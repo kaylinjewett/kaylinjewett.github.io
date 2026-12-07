@@ -6,7 +6,7 @@
   <body>
     {% include nav.html %}
     <main class="container">
-      {{ content }}
+      {% include links.html html=content %}
     </main>
     {% include footer.html %}
   </body>

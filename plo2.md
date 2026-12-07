@@ -1,12 +1,13 @@
 ---
 layout: page
-title: "Program Learning Objective #2"
-nav: false
-subtitle: "Students will demonstrate knowledge of and apply basic research methods in psychology, including research design, data analysis, and interpretation."
+title: "The Scientific Mind"
+nav: true
+nav_order: 2
+subtitle: "Program Learning Objective 2: Students will demonstrate knowledge of and apply basic research methods in psychology, including research design, data analysis, and interpretation."
 
 ---
  
-In my class, Experimental Psychology, we learned the basics of research design in psychology and performed our own research as a class. I completed a literature review, drafted hypotheses, conducted research, interpreted data, and wrote a formal research paper. Completed in August of 2026, my paper, titled, Gratitude and Prosocial Intentions: The Moderating Effect of Social Desirability, taught me how to write a professional research paper from start to finish. I learned how to pick a research design, recruit participants, chart data, interpret data analysis and write it so that it is logical to readers. 
+In my class, Experimental Psychology, we learned the basics of research design in psychology and performed our own research as a class. I completed a literature review, drafted hypotheses, conducted research, interpreted data, and wrote a formal research paper. Completed in August of 2026, my paper, titled, _Gratitude and Prosocial Intentions: The Moderating Effect of Social Desirability_, taught me how to write a professional research paper from start to finish. I learned how to pick a research design, recruit participants, chart data, interpret data analysis and write it so that it is logical to readers. 
 
 This project was significant to me because it encouraged me to do something I had never done before. It challenged me to learn how to write a professional paper while adhering to the same steps the rest of my classmates used. It taught me to let go of perfectionism and be content with the work of my teammates. I learned that I did not have to get every detail of the paper perfect to still abide by the style guide. Just because I did not watch my classmates conduct the experiment on their participants did not mean that they did not do it correctly. I learned to trust that they were pulling their weight. 
 
@@ -17,3 +18,5 @@ While completing this project, I learned how little I knew about research design
 A scientific mind looks at the world through the lens of curiosity. It uses empirical evidence and logical reasoning to develop a picture of the world. The scientific mind is also humble and willing to admit to mistakes and adapt to new information. Because my hypothesis was unsupported, I had the opportunity to adapt in real time. Experimental psychology grew my scientific mind and I began to look at the events of my life and wonder why they happened the way they did. I wondered why people made the choices they made and what influenced them. Completing an entire research project opened my curiosity to a new level. Increased curiosity and a continual reduction of perfectionism will serve me well as I continue on this journey. 
 
 The skills I gained while completing this project and PLO have greatly prepared me for OT school. They have taught me the basics of research methods, professional style APA papers, and data analysis and interpretation. This knowledge will serve me well as I further my education and eventually become a practicing OT. The skills of performing and understanding research are crucial to ensure that interventions are backed by research. I have seen this to be true in my work with young adults and have seen that interventions are most helpful when they have been well researched as effective. I look forward to continually learning as the field continues to develop. 
+
+[See _Gratitude and Prosocial Intentions: The Moderating Effect of Social Desirability_ paper here.]({{ "/assets/docs/gratitude-and-prosocial-intentions.pdf" | relative_url }}){: .document}

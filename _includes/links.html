@@ -1,0 +1,15 @@
+{%- comment -%} Open off-site links and PDFs in a new tab {%- endcomment -%}
+{%- assign parts = include.html | split: '<a href="' -%}
+{%- for part in parts -%}
+  {%- if forloop.first -%}
+    {{ part }}
+  {%- else -%}
+    {%- assign href = part | split: '"' | first | split: '#' | first | split: '?' | first | downcase -%}
+    {%- assign ext = href | slice: -4, 4 -%}
+    {%- if href contains "://" or ext == ".pdf" -%}
+      <a target="_blank" rel="noopener" href="{{ part }}
+    {%- else -%}
+      <a href="{{ part }}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}

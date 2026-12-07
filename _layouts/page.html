@@ -8,6 +8,6 @@ layout: default
 {% endif %}
 {% include rule.html class="flip" %}
 
-<div class="justify page-body">
+<div class="threecol justify {{ page.name | remove: ".md" }}">
   {{ content }}
 </div>
