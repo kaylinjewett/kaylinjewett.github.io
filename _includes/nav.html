@@ -6,6 +6,7 @@
     {% for p in nav_pages %}
     <li{% if page.url == p.url %} class="active"{% endif %}><a href="{{ p.url | relative_url }}">{{ p.title | replace: " ", "&nbsp;" }}</a></li>
     {% endfor %}
+    <li><a href="mailto:{{ site.email }}">Contact&nbsp;Me</a></li>
   </ul>
 </div>
 {% endif %}
